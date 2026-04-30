@@ -2,6 +2,9 @@
 
 A modern, production-quality Pokémon browser built with Next.js 14, TypeScript, Tailwind CSS, and Supabase authentication.
 
+## 🌐 Live Demo
+https://pokedex-lite-9dae.vercel.app
+
 ## 🚀 Tech Stack
 
 | Tech | Reason |
